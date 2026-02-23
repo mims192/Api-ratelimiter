@@ -1,0 +1,13 @@
+hono is easy to deploy on cloudflare workers
+
+rate limiting-2 steps
+creating api
+rate limiting endpoint
+
+c the context from hono in cb function
+{} empty object
+wrangler- deploy and prevew , cli for cloudflare worker\
+429 status-too many request
+redis -in memory data store
+very fast,comapred to traditional
+upstash/redis-- http/rest based redis client for ts  to simply interact with db

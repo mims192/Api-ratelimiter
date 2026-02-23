@@ -1,0 +1,5 @@
+compatibility_date="2026-02-02"
+name="placeholder-api-2"
+[vars]
+REDIS_URL="https://rapid-eft-44702.upstash.io"
+REDIS_TOKEN="Aa6eAAIncDE3YzYyNjEzMjc5OWU0OTY1YjY1NWUwMTdhZDU5ZjU2ZHAxNDQ3MDI"

@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev":"wrangler dev index.ts",
+    "dev": "wrangler dev index.ts",
+    "deploy":"wrangler deploy --minify index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -14,6 +15,8 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "@upstash/ratelimit": "^2.0.8",
+    "@upstash/redis": "^1.36.2",
     "hono": "^4.12.2",
     "wrangler": "^4.67.0"
   }
